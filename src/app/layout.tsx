@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -63,6 +64,7 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} dark scroll-smooth antialiased`}
     >
       <body className="min-h-full flex flex-col bg-[#07080c] text-slate-100 font-sans selection:bg-emerald-500/30 selection:text-emerald-300">
+        <GoogleAnalytics />
         {children}
       </body>
     </html>
