@@ -17,7 +17,7 @@ const description =
   "Full-stack software engineer at PlanPost AI in Dhaka, working with React, TypeScript, Node.js and PostgreSQL.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sakibwho.vercel.app"),
+  metadataBase: new URL("https://shahriarsakib.vercel.app"),
   title,
   description,
   authors: [{ name: "Shahriar Sakib" }],

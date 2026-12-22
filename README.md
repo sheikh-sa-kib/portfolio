@@ -1,6 +1,6 @@
 # Shahriar Sakib: portfolio
 
-Personal website of Shahriar Sakib, software engineer. Live at [sakibwho.vercel.app](https://sakibwho.vercel.app).
+Personal website of Shahriar Sakib, software engineer. Live at [shahriarsakib.vercel.app](https://shahriarsakib.vercel.app).
 
 Built with Next.js, React, TypeScript and Tailwind CSS.
 
