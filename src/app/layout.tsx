@@ -1,73 +1,47 @@
-import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Archivo, JetBrains_Mono } from "next/font/google";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
+  axes: ["wdth"],
   display: "swap",
 });
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-  display: "swap",
-});
+const mono = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"], display: "swap" });
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-  display: "swap",
-});
+const title = "Shahriar Sakib, Software Engineer";
+const description =
+  "Full-stack software engineer at PlanPost AI in Dhaka, working with React, TypeScript, Node.js and PostgreSQL.";
 
 export const metadata: Metadata = {
-  title: "SAKIB'S PORTFOLIO",
-  description:
-    "Personal portfolio of Shahriar Sakib, final-year Computer Science & Engineering (CSE) student at BRAC University proficient across Software Engineering, Full-Stack Web Development, Machine Learning, and IoT Systems.",
-  keywords: [
-    "Shahriar Sakib",
-    "Software Engineer",
-    "Full-Stack Developer",
-    "Computer Science & Engineering",
-    "Machine Learning",
-    "BRAC University",
-    "IoT Systems",
-    "Swarm AI",
-  ],
+  metadataBase: new URL("https://sakibwho.vercel.app"),
+  title,
+  description,
   authors: [{ name: "Shahriar Sakib" }],
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "SAKIB'S PORTFOLIO",
-    description:
-      "Building high-performance software systems across Full-Stack Web Development, Machine Learning, and IoT.",
-    url: "https://shahriarsakib.vercel.app",
-    siteName: "SAKIB'S PORTFOLIO",
+    title,
+    description,
+    url: "/",
+    siteName: "Shahriar Sakib",
     locale: "en_US",
     type: "website",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "SAKIB'S PORTFOLIO",
-    description:
-      "Building high-performance software systems across Full-Stack Web Development, Machine Learning, and IoT.",
-  },
+  twitter: { card: "summary_large_image", title, description },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = { themeColor: "#0c0c0e" };
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} dark scroll-smooth antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-[#07080c] text-slate-100 font-sans selection:bg-emerald-500/30 selection:text-emerald-300">
+    <html lang="en" className={`${archivo.variable} ${mono.variable} antialiased`}>
+      <body className="font-sans">
         <GoogleAnalytics />
         {children}
       </body>
     </html>
   );
 }
-

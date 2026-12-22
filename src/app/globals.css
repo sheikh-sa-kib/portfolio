@@ -1,84 +1,203 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-mono: var(--font-mono), monospace;
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 
-  --color-emerald-accent: #10b981;
-  --color-amber-badge: #f59e0b;
-  --color-bg-dark: #07080c;
-  --color-card-dark: #0e1017;
-  --color-card-border: rgba(255, 255, 255, 0.08);
-}
+  --color-night: #0c0c0e;
+  --color-raised: #161619;
+  --color-line: #2c2b2e;
+  --color-bone: #f3eee4;
+  --color-soft: #aaa59b;
+  --color-signal: #ff6b35;
 
-:root {
-  --font-display: var(--font-space-grotesk);
-  --font-sans: var(--font-inter);
-  --font-mono: var(--font-mono);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: #07080c;
-}
-::-webkit-scrollbar-thumb {
-  background: #1e2433;
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #10b981;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  scrollbar-color: #4a484c var(--color-night);
+  color-scheme: dark;
+  background: var(--color-night);
 }
 
-/* Typography Headings */
-h1, h2, h3, h4, .font-display {
-  font-family: var(--font-display);
+body {
+  background: var(--color-night);
+  color: var(--color-bone);
+  caret-color: var(--color-signal);
 }
 
-/* Background Grid Lines Utility */
-.bg-grid-pattern {
-  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 40px 40px;
+::selection {
+  background: var(--color-signal);
+  color: var(--color-night);
 }
 
-.bg-radial-glow {
-  background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.12) 0%, rgba(7, 8, 12, 0) 70%);
+:focus-visible {
+  outline: 2px solid var(--color-signal);
+  outline-offset: 4px;
+  border-radius: 6px;
 }
 
-.glass-card {
-  background: rgba(14, 16, 23, 0.75);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
-.glass-card:hover {
-  border-color: rgba(16, 185, 129, 0.3);
+p {
+  text-wrap: pretty;
 }
 
-/* Monospace Stat Badge */
-.stat-badge {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.05em;
-  padding: 0.25rem 0.6rem;
-  border-radius: 4px;
-  background: rgba(245, 158, 11, 0.1);
-  color: #fbbf24;
-  border: 1px solid rgba(245, 158, 11, 0.3);
+.shell {
+  width: 100%;
+  max-width: 96rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
 }
 
-.tech-tag {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  padding: 0.2rem 0.5rem;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.05);
-  color: #94a3b8;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+@media (min-width: 768px) {
+  .shell {
+    padding-inline: 2.5rem;
+  }
 }
 
+/* Wide cut of Archivo, used only for display text. */
+.display {
+  font-stretch: 125%;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.display-xl {
+  font-size: clamp(1.75rem, 6.6vw, 5.5rem);
+  text-transform: uppercase;
+}
+
+.reveal-line {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 420ms var(--ease-out-expo);
+}
+
+a:hover .reveal-line,
+a:focus-visible .reveal-line,
+a.reveal-line:hover {
+  background-size: 100% 1px;
+}
+
+/* Sections rise into place as they enter, where the browser supports it. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rise {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+
+    .grow-bar {
+      transform-origin: left;
+      animation: grow linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 35%;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0.15;
+    transform: translateY(56px);
+  }
+}
+
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Career branch. Timeline.tsx sets --drawn while scrolling. */
+.rail {
+  position: relative;
+}
+
+.rail::before,
+.rail::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -1.5px;
+  width: 3px;
+  background: #3a383c;
+}
+
+.rail::after {
+  background: var(--color-signal);
+  transform: scaleY(var(--drawn, 1));
+  transform-origin: top;
+}
+
+.rail-node {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  translate: -50% 0;
+  border: 3px solid var(--color-signal);
+  border-radius: 50%;
+  background: var(--color-signal);
+  box-shadow: 0 0 0 5px var(--color-night);
+  transition:
+    scale 420ms var(--ease-out-expo),
+    background-color 200ms,
+    border-color 200ms;
+}
+
+.rail-node[data-waiting] {
+  scale: 0.6;
+  border-color: #77736c;
+  background: var(--color-night);
+}
+
+/* Thesis map */
+.street-hit {
+  stroke: transparent;
+  cursor: pointer;
+}
+
+.street:hover .street-face {
+  stroke: #8a5a45;
+}
+
+.route-line {
+  stroke-dasharray: 1;
+  animation: draw-route 1400ms var(--ease-out-expo);
+}
+
+.route-marker {
+  offset-rotate: 0deg;
+  offset-distance: 100%;
+  animation: drive-route 2200ms cubic-bezier(0.45, 0, 0.2, 1);
+}
+
+@keyframes draw-route {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes drive-route {
+  from {
+    offset-distance: 0%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .route-line,
+  .route-marker {
+    animation: none;
+  }
+}
