@@ -221,7 +221,7 @@
       <a href="tel:+8801612350860"><i class="ci">📞</i>+880 1612-350860</a>
       <a href="mailto:shahriarsakib1205@gmail.com"><i class="ci">✉️</i>shahriarsakib1205@gmail.com</a>
       <a href="https://sakibwho.vercel.app" target="_blank"><i class="ci">🌐</i>Portfolio</a>
-      <a href="https://github.com/sakibisactive" target="_blank">
+      <a href="https://github.com/sheikh-sa-kib" target="_blank">
         <svg class="brand-icon" viewBox="0 0 16 16" fill="currentColor" aria-label="GitHub">
           <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
             0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
@@ -232,7 +232,7 @@
             .51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48
             0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8
             c0-4.42-3.58-8-8-8z"/>
-        </svg>github.com/sakibisactive
+        </svg>github.com/sheikh-sa-kib
       </a>
       <a href="https://linkedin.com/in/shahriar-sakib-6364903b9" target="_blank">
         <svg class="brand-icon" viewBox="0 0 24 24" aria-label="LinkedIn">
@@ -357,7 +357,7 @@
       <span class="skill-value">React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand</span>
 
       <span class="skill-label">Backend</span>
-      <span class="skill-value">Node.js, Express.js, REST APIs, Socket.IO, Prisma, BullMQ</span>
+      <span class="skill-value">Node.js, Express.js, REST APIs, Fastify, Socket.IO, Prisma, BullMQ</span>
 
       <span class="skill-label">Databases</span>
       <span class="skill-value">PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firebase</span>
@@ -408,49 +408,108 @@
   <section>
     <h2 class="section-title">Projects</h2>
 
-    <!-- Project 1: SoulSync -->
     <div class="entry">
       <div>
         <div class="entry-title">
-          SoulSync · Partner Matching Web Platform
-          <a href="https://soulsyncbd.vercel.app" target="_blank"
+          Quarters · Multi-Tenant Workspace
+          <a href="https://multi-tenant-workspace-pied.vercel.app" target="_blank"
              style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--accent);">
             🔗 Live
           </a>
-          <a href="https://github.com/sakibisactive/SoulSync" target="_blank"
+          <a href="https://github.com/sheikh-sa-kib/multi-tenant-workspace" target="_blank"
              style="font-size:11.5px; font-weight:400; margin-left:0.4rem; color:var(--muted);">
             ⌥ GitHub
           </a>
         </div>
-        <div class="entry-sub">MERN Stack &middot; React 19 &middot; TypeScript &middot; Redux Toolkit + RTK Query &middot; Socket.IO &middot; Cloudinary &middot; Tailwind CSS</div>
-      </div>
-      <div class="entry-date">2025</div>
-      <ul class="entry-bullets">
-        <li>Built a 5-dimensional weighted matching engine (Personality 35%, Interests 25%, Lifestyle 20%, Age 10%, Location 10%) with real-time Socket.IO chat, typing indicators, read receipts, and multi-photo upload via Cloudinary.</li>
-        <li>JWT access/refresh tokens, bcrypt hashing, HTTP-only cookies, RBAC (Guest/User/Admin), and a full admin dashboard with user analytics, report queues, and moderation tools.</li>
-      </ul>
-    </div>
-
-    <!-- Project 2: ConnectHub -->
-    <div class="entry">
-      <div>
-        <div class="entry-title">
-          ConnectHub · Real-Time Messaging Platform
-          <a href="https://connecthubinbd.vercel.app" target="_blank"
-             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--accent);">
-            🔗 Live
-          </a>
-          <a href="https://github.com/sakibisactive/ConnectHub" target="_blank"
-             style="font-size:11.5px; font-weight:400; margin-left:0.4rem; color:var(--muted);">
-            ⌥ GitHub
-          </a>
-        </div>
-        <div class="entry-sub">MongoDB Atlas, Express.js, React.js, Node.js &middot; Socket.IO &middot; Redis (Upstash) &middot; JWT Auth</div>
+        <div class="entry-sub">Next.js · TypeScript · Supabase · PostgreSQL Row-Level Security · Stripe</div>
       </div>
       <div class="entry-date">2026</div>
       <ul class="entry-bullets">
-        <li>Built a production-grade real-time chat app with Socket.IO WebSocket messaging and Upstash Redis caching, deployed live on Vercel.</li>
-        <li>Implemented JWT authentication, encrypted WebSocket rooms, persistent message history with MongoDB Atlas, and a responsive UI.</li>
+        <li>Isolated tenant data with row-level security verified by attack tests; added four roles, invitations, audit log and order-independent subscription billing.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div>
+        <div class="entry-title">
+          SeatLock · Seat Booking
+          <a href="https://event-booking-frontend-ruddy.vercel.app" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--accent);">
+            🔗 Live
+          </a>
+          <a href="https://github.com/sheikh-sa-kib/event-booking-backend" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.4rem; color:var(--muted);">
+            ⌥ GitHub
+          </a>
+        </div>
+        <div class="entry-sub">Next.js · Express · PostgreSQL · Redis</div>
+      </div>
+      <div class="entry-date">2026</div>
+      <ul class="entry-bullets">
+        <li>Compared four locking strategies with idempotent bookings; the three safe ones sold no seat twice with 500 concurrent requests for it.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div>
+        <div class="entry-title">
+          Marginalia · Collaborative Notes
+          <a href="https://collab-notes-frontend-seven.vercel.app" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--accent);">
+            🔗 Live
+          </a>
+          <a href="https://github.com/sheikh-sa-kib/collab-notes-backend" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.4rem; color:var(--muted);">
+            ⌥ GitHub
+          </a>
+        </div>
+        <div class="entry-sub">Next.js · Yjs (CRDT) · Tiptap · WebSockets · PostgreSQL</div>
+      </div>
+      <div class="entry-date">2026</div>
+      <ul class="entry-bullets">
+        <li>Built real-time and offline editing in which concurrent changes merge without overwriting each other.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div>
+        <div class="entry-title">
+          Switchboard · Feature Flags
+          <a href="https://feature-flags-frontend.vercel.app" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--accent);">
+            🔗 Live
+          </a>
+          <a href="https://github.com/sheikh-sa-kib/feature-flags-backend" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.4rem; color:var(--muted);">
+            ⌥ GitHub
+          </a>
+        </div>
+        <div class="entry-sub">Next.js · Fastify · PostgreSQL · Redis</div>
+      </div>
+      <div class="entry-date">2026</div>
+      <ul class="entry-bullets">
+        <li>Built percentage rollouts, targeting, scheduled changes, an audit log and a live-updating SDK.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div>
+        <div class="entry-title">
+          Fingerprint · Error Tracking
+          <a href="https://error-tracking-frontend-five.vercel.app" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--accent);">
+            🔗 Live
+          </a>
+          <a href="https://github.com/sheikh-sa-kib/error-tracking-backend" target="_blank"
+             style="font-size:11.5px; font-weight:400; margin-left:0.4rem; color:var(--muted);">
+            ⌥ GitHub
+          </a>
+        </div>
+        <div class="entry-sub">Next.js · Fastify · BullMQ · Redis · PostgreSQL</div>
+      </div>
+      <div class="entry-date">2026</div>
+      <ul class="entry-bullets">
+        <li>Built browser and Node SDKs, crash grouping, source map symbolication and webhook alerts on queued workers.</li>
       </ul>
     </div>
 
@@ -459,10 +518,6 @@
       <div>
         <div class="entry-title">
           Doctor Handwriting Recognition
-          <a href="https://github.com/sakibisactive/Doctor-Handwriting-Recognition-ML-project" target="_blank"
-             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--muted);">
-            ⌥ GitHub
-          </a>
         </div>
         <div class="entry-sub">Python, TensorFlow/Keras &middot; DenseNet121, MobileNetV3, ResNet50, ViT-B16, CNN-Transformer</div>
       </div>
@@ -477,10 +532,6 @@
       <div>
         <div class="entry-title">
           News Headline Text Classification
-          <a href="https://github.com/sakibisactive/News-Headline-Text-Classification-NLP-Project" target="_blank"
-             style="font-size:11.5px; font-weight:400; margin-left:0.5rem; color:var(--muted);">
-            ⌥ GitHub
-          </a>
         </div>
         <div class="entry-sub">Python, Scikit-learn, TensorFlow &middot; SimpleRNN, LSTM, GRU, Logistic Regression, DNN</div>
       </div>

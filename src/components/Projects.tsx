@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import Tag from "./Tag";
 import { featuredProjects, otherProjects } from "@/lib/content";
 
-const surfaces = ["bg-[#f4c9c4] text-[#2b1214]", "bg-[#2546d8] text-white", "bg-[#e9dfcf] text-[#1d1914]"];
+const surfaces = ["bg-[#f4c9c4] text-[#2b1214]", "bg-[#2546d8] text-white", "bg-[#e9dfcf] text-[#1d1914]", "bg-[#1f5c45] text-white", "bg-[#c9b8f5] text-[#1c1430]"];
 
 export default function Projects() {
   return (
@@ -18,7 +18,7 @@ export default function Projects() {
             <article
               key={project.name}
               className={`overflow-hidden rounded-3xl lg:sticky lg:grid lg:min-h-[min(40rem,calc(100svh-8rem))] lg:grid-cols-[1fr_1.5fr] ${surfaces[i]}`}
-              style={{ top: `${5.5 + i * 1.25}rem` }}
+              style={{ top: `${5.5 + i * 0.75}rem` }}
             >
               <div className="flex flex-col justify-between gap-10 p-6 md:p-10">
                 <div>
@@ -40,15 +40,18 @@ export default function Projects() {
                       Visit site<span className="sr-only">: {project.name}</span>
                       <ArrowUpRight size={18} strokeWidth={1.75} aria-hidden="true" />
                     </a>
-                    <a
-                      href={project.code}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="rounded-full border border-current px-5 py-3 focus-visible:outline-current"
-                    >
-                      <span className="reveal-line">View code</span>
-                      <span className="sr-only">: {project.name}</span>
-                    </a>
+                    {project.code.map((repo) => (
+                      <a
+                        key={repo.url}
+                        href={repo.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="rounded-full border border-current px-5 py-3 focus-visible:outline-current"
+                      >
+                        <span className="reveal-line">{repo.label}</span>
+                        <span className="sr-only">: {project.name}</span>
+                      </a>
+                    ))}
                   </p>
                 </div>
               </div>
@@ -60,7 +63,7 @@ export default function Projects() {
                   alt={project.alt}
                   fill
                   sizes="(min-width: 1024px) 60vw, 100vw"
-                  className="object-cover object-top"
+                  className="object-contain"
                 />
                 </div>
               </div>

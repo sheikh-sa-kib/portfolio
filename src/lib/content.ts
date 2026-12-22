@@ -1,6 +1,6 @@
 export const links = {
   email: "shahriarsakib1205@gmail.com",
-  github: "https://github.com/sakibisactive",
+  github: "https://github.com/sheikh-sa-kib",
   linkedin: "https://www.linkedin.com/in/shahriar-sakib-6364903b9",
   resume: "/resume.pdf",
 };
@@ -30,38 +30,78 @@ export const roles = [
 
 export const featuredProjects = [
   {
-    name: "SoulSync",
-    kind: "Partner matching platform",
-    year: "2025",
-    image: "/images/soulsync.webp",
-    alt: "SoulSync home page with the headline Find Your Perfect Match",
-    summary:
-      "Scores compatibility across five weighted dimensions: personality, interests, lifestyle, age and location. Matches can chat in real time, and admins get moderation queues and user analytics.",
-    tech: "React, TypeScript, Redux Toolkit, Node.js, Socket.IO",
-    live: "https://soulsyncbd.vercel.app",
-    code: "https://github.com/sakibisactive/SoulSync",
-  },
-  {
-    name: "ConnectHub",
-    kind: "Real-time messaging",
+    name: "Quarters",
+    kind: "Multi-tenant workspaces",
     year: "2026",
-    image: "/images/connecthub.webp",
-    alt: "ConnectHub sign-in screen",
-    summary: "Direct and group chat over WebSockets, with typing indicators, live presence and Redis caching.",
-    tech: "React, Node.js, MongoDB, Socket.IO, Redis",
-    live: "https://connecthubinbd.vercel.app",
-    code: "https://github.com/sakibisactive/ConnectHub",
+    image: "/images/quarters.webp",
+    alt: "Quarters home page with the headline Separate premises, isolated data",
+    summary:
+      "Teams get separate workspaces, with PostgreSQL row-level security keeping their data apart and attack tests that try to break it. Four roles, invitations, an audit log and subscription billing.",
+    tech: "Next.js, TypeScript, Supabase, PostgreSQL, Stripe",
+    live: "https://multi-tenant-workspace-pied.vercel.app",
+    code: [
+      { label: "Code", url: "https://github.com/sheikh-sa-kib/multi-tenant-workspace" },
+    ],
   },
   {
-    name: "Apex Store",
-    kind: "E-commerce platform",
-    year: "2025",
-    image: "/images/ecommerce.webp",
-    alt: "Apex Store home page showing a featured sneaker and popular products",
-    summary: "A full shop with product catalogues, accounts, a saved cart and order history.",
-    tech: "React, Express, MongoDB, Tailwind CSS",
-    live: "https://e-commerceinbd.vercel.app",
-    code: "https://github.com/sakibisactive/E-commerce",
+    name: "SeatLock",
+    kind: "Seat booking",
+    year: "2026",
+    image: "/images/seatlock.webp",
+    alt: "SeatLock event page showing Midnight Jazz with seats left",
+    summary:
+      "Live seat maps with timed holds. Four locking strategies can be compared side by side: with 500 requests for one seat, the three safe ones never sold it twice.",
+    tech: "Next.js, Express, PostgreSQL, Redis",
+    live: "https://event-booking-frontend-ruddy.vercel.app",
+    code: [
+      { label: "Frontend code", url: "https://github.com/sheikh-sa-kib/event-booking-frontend" },
+      { label: "Backend code", url: "https://github.com/sheikh-sa-kib/event-booking-backend" },
+    ],
+  },
+  {
+    name: "Marginalia",
+    kind: "Collaborative notes",
+    year: "2026",
+    image: "/images/marginalia.webp",
+    alt: "Marginalia sign-in page beside a note being edited by two people",
+    summary:
+      "Two people can write in the same note at once, even offline. Changes merge through CRDTs, so nothing gets overwritten.",
+    tech: "Next.js, Yjs, Tiptap, WebSockets, PostgreSQL",
+    live: "https://collab-notes-frontend-seven.vercel.app",
+    code: [
+      { label: "Frontend code", url: "https://github.com/sheikh-sa-kib/collab-notes-frontend" },
+      { label: "Backend code", url: "https://github.com/sheikh-sa-kib/collab-notes-backend" },
+    ],
+  },
+  {
+    name: "Switchboard",
+    kind: "Feature flags",
+    year: "2026",
+    image: "/images/switchboard.webp",
+    alt: "Switchboard sign-in page beside three feature flags",
+    summary:
+      "Turn features on for some users without deploying again: percentage rollouts, targeting rules, scheduled changes, an audit log and an SDK that updates live.",
+    tech: "Next.js, Fastify, PostgreSQL, Redis",
+    live: "https://feature-flags-frontend.vercel.app",
+    code: [
+      { label: "Frontend code", url: "https://github.com/sheikh-sa-kib/feature-flags-frontend" },
+      { label: "Backend code", url: "https://github.com/sheikh-sa-kib/feature-flags-backend" },
+    ],
+  },
+  {
+    name: "Fingerprint",
+    kind: "Error tracking",
+    year: "2026",
+    image: "/images/fingerprint.webp",
+    alt: "Fingerprint sign-in page beside a list of grouped errors",
+    summary:
+      "Browser and Node SDKs report crashes, and repeats are grouped into one issue. Queued workers handle grouping, source maps and webhook alerts.",
+    tech: "Next.js, Fastify, BullMQ, Redis, PostgreSQL",
+    live: "https://error-tracking-frontend-five.vercel.app",
+    code: [
+      { label: "Frontend code", url: "https://github.com/sheikh-sa-kib/error-tracking-frontend" },
+      { label: "Backend code", url: "https://github.com/sheikh-sa-kib/error-tracking-backend" },
+    ],
   },
 ];
 
@@ -71,14 +111,14 @@ export const otherProjects = [
     year: "2025",
     summary: "Compared 24 text classification pipelines. A bidirectional GRU came out best, with a macro F1 of 0.9276.",
     tech: "Python, TensorFlow, Scikit-learn",
-    code: "https://github.com/sakibisactive/News-Headline-Text-Classification-NLP-Project",
+    code: null,
   },
   {
     name: "Doctor handwriting recognition",
     year: "2026",
     summary: "Benchmarked five deep learning models on handwritten prescriptions, from preprocessing to evaluation.",
     tech: "Python, TensorFlow, ResNet50, ViT-B16",
-    code: "https://github.com/sakibisactive/Doctor-Handwriting-Recognition-ML-project",
+    code: null,
   },
   {
     name: "A.Q.U.A. aquarium automation",
@@ -103,7 +143,7 @@ export const thesisResults = [
 export const skills = [
   ["Languages", "JavaScript, TypeScript, Python, SQL, C"],
   ["Frontend", "React, Next.js, Tailwind CSS, Redux Toolkit, Zustand"],
-  ["Backend", "Node.js, Express, REST APIs, Socket.IO, Prisma, BullMQ"],
+  ["Backend", "Node.js, Express, Fastify, REST APIs, Socket.IO, Prisma, BullMQ"],
   ["Databases", "PostgreSQL, MySQL, MongoDB, Redis, Supabase, Firebase"],
   ["Integrations", "Google Ads, Google Analytics 4, YouTube, WhatsApp, Stripe, OpenAI, Gemini"],
   ["Machine learning", "TensorFlow, Keras, Scikit-learn, NumPy, Pandas, Matplotlib"],

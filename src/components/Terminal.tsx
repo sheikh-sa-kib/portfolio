@@ -6,7 +6,7 @@ import { featuredProjects, links, otherProjects, roles, skills } from "@/lib/con
 type Entry = { id: number; command: string; output: React.ReactNode };
 
 const HOME = "sakib@dhaka";
-const suggestions = ["whoami", "experience", "projects", "skills", "open soulsync"];
+const suggestions = ["whoami", "experience", "projects", "skills", "open seatlock"];
 
 const targets: Record<string, string> = {
   ...Object.fromEntries(featuredProjects.map((p) => [p.name.toLowerCase().replaceAll(" ", ""), p.live])),
