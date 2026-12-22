@@ -39,6 +39,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${archivo.variable} ${mono.variable} antialiased`}>
       <body className="font-sans">
+        {/* Wakes the free Render backend early; it sleeps after 15 idle minutes. */}
+        <img src="https://event-booking-backend-rp8h.onrender.com/healthz" alt="" hidden />
+        <img src="https://collab-notes-backend-awho.onrender.com/healthz" alt="" hidden />
+        <img src="https://feature-flags-backend.onrender.com/healthz" alt="" hidden />
+        <img src="https://error-tracking-backend-guca.onrender.com/healthz" alt="" hidden />
         <GoogleAnalytics />
         {children}
       </body>
