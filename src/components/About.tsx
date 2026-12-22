@@ -22,7 +22,7 @@ export default function About() {
             width={880}
             height={1140}
             sizes="(min-width: 1024px) 480px, 100vw"
-            className="aspect-[4/5] w-full max-w-[30rem] rounded-3xl object-cover object-[50%_60%]"
+            className="aspect-[4/5] w-full max-w-[30rem] rounded-3xl object-cover"
           />
           <div className="flex flex-col justify-between gap-14">
             <div>
