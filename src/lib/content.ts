@@ -103,6 +103,20 @@ export const featuredProjects = [
       { label: "Backend code", url: "https://github.com/sheikh-sa-kib/error-tracking-backend" },
     ],
   },
+  {
+    name: "FraudGuard",
+    kind: "Fact-checking",
+    year: "2026",
+    image: "/images/fraudguard.webp",
+    alt: "FraudGuard home page with the headline Check before you share",
+    summary:
+      "Paste a link, type a claim or upload a file, follow the check live, then read a verdict with its sources. The frontend runs on demo data, behind an API layer that is ready for a real backend.",
+    tech: "React, TypeScript, Vite, Tailwind CSS, TanStack Query",
+    live: "https://fraudguard-frontend-beige.vercel.app",
+    code: [
+      { label: "Code", url: "https://github.com/sheikh-sa-kib/fraudguard-frontend" },
+    ],
+  },
 ];
 
 export const otherProjects = [

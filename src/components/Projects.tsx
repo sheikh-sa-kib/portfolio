@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import Tag from "./Tag";
 import { featuredProjects, otherProjects } from "@/lib/content";
 
-const surfaces = ["bg-[#f4c9c4] text-[#2b1214]", "bg-[#2546d8] text-white", "bg-[#e9dfcf] text-[#1d1914]", "bg-[#1f5c45] text-white", "bg-[#c9b8f5] text-[#1c1430]"];
+const surfaces = ["bg-[#f4c9c4] text-[#2b1214]", "bg-[#2546d8] text-white", "bg-[#e9dfcf] text-[#1d1914]", "bg-[#1f5c45] text-white", "bg-[#c9b8f5] text-[#1c1430]", "bg-[#f3c969] text-[#2a1e05]"];
 
 export default function Projects() {
   return (
