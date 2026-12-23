@@ -112,7 +112,7 @@ export const featuredProjects = [
     summary:
       "Paste a link, type a claim or upload a file, follow the check live, then read a verdict with its sources. The frontend runs on demo data, behind an API layer that is ready for a real backend.",
     tech: "React, TypeScript, Vite, Tailwind CSS, TanStack Query",
-    live: "https://fraudguard-frontend-beige.vercel.app",
+    live: "https://fraudguard-bd.vercel.app",
     code: [
       { label: "Code", url: "https://github.com/sheikh-sa-kib/fraudguard-frontend" },
     ],
